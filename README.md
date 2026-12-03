@@ -27,7 +27,7 @@ Foundation typedefs re-exported from `apple-cf`.
 servicemanagement-rs = "0.5"
 ```
 
-Requires macOS 13 or later and Rust 1.82 or later.
+Requires macOS 13 or later and Rust 1.83 or later.
 
 Build an `x86_64` macOS binary with a deployment target of macOS 13.0 or later. Rust builds
 `x86_64` macOS binaries for macOS 10.12 by default. With that target, the binary loads the Swift runtime
